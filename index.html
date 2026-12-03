@@ -243,6 +243,57 @@ td.inc{background:#F1F8F3}td.exc{background:#F4F1E6}td.exc .cell{color:var(--mut
 .chainstrip button{width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 12px;display:flex;flex-direction:column;gap:1px}.chainstrip button:hover{border-color:var(--pine2)}.chainstrip b{font-size:13.5px}.chainstrip em{font-style:normal;font-size:12px;color:var(--mut)}.cs-n{font:600 10.5px "IBM Plex Mono",monospace;color:var(--pine2)}
 .q4g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:10px 0 14px}.q4{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:12px 14px}.q4 h4{font-size:14px;margin:2px 0 6px}.q4 p{margin:2px 0}.qn{font:600 10.5px "IBM Plex Mono",monospace;color:var(--pine2)}
 @media(max-width:900px){.chainstrip{flex-direction:column}.chainstrip li::after{display:none}}
+/* v3: visual redesign */
+.bigcs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 14px}@media(max-width:900px){.bigcs{grid-template-columns:1fr 1fr}}
+.bigc{text-align:left;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c,#999);border-radius:var(--rad);padding:14px 16px;display:flex;flex-direction:column;gap:2px;box-shadow:var(--sh)}.bigc:hover{border-color:var(--pine2)}
+.bigc b{font:600 44px/1.05 Fraunces,serif}.bigc>span:last-child{color:var(--mut);font-size:14px}.bi{color:var(--c)}
+.c-blue{--c:#2F5D8C}.c-amber{--c:#C8901A}.c-red{--c:#B5532A}.c-green{--c:#2F7A4D}
+.hm{align-items:start}.act{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line2)}.act:last-child{border:0}.ai{width:34px;height:34px;border-radius:50%;background:var(--pinebg);color:var(--pine);display:grid;place-items:center;flex:none}.at{flex:1;font-weight:500}.cn{background:var(--turm);color:#1B2A24;border-radius:12px;padding:0 9px;font-weight:700;font-size:13px}
+.journey{list-style:none;padding:0;margin:0;display:flex;gap:6px}.journey li{flex:1;position:relative}.journey li:not(:last-child)::after{content:"";position:absolute;top:22px;right:-6px;width:6px;height:2px;background:var(--line)}
+.journey button{width:100%;background:none;border:0;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;padding:2px}.jn{width:44px;height:44px;border-radius:50%;background:var(--pine);color:#fff;display:grid;place-items:center}.journey button:hover .jn{background:var(--turm);color:#1B2A24}.journey b{font-size:13px}.journey em{font-style:normal;font-size:11.5px;color:var(--mut)}
+.rcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px}.rcard{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper)}.rcard>div{flex:1;min-width:0}.rcard b{display:block}.rcard span:not(.av):not(.wf){font-size:12.5px;color:var(--mut)}
+.av{width:38px;height:38px;border-radius:50%;background:var(--pine2);color:#fff;display:grid;place-items:center;font-weight:700;flex:none;font-size:14px}.av.sm{width:26px;height:26px;font-size:11px}.av.big{width:56px;height:56px;font-size:20px}
+.more{margin:12px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:10px 16px}.more summary{cursor:pointer;font-weight:600;color:var(--ink2)}
+.cvr{display:flex;gap:10px;align-items:center;margin:6px 0}.cvr b{width:50px;font-size:12.5px}.cvr .cvb{flex:1;height:14px}
+.grow{flex:1}.tip{border-bottom:1px dotted var(--mut);cursor:help}
+.phead{display:flex;gap:16px;align-items:center;padding:18px 0 8px;flex-wrap:wrap}.phead h1{font-size:26px}
+.pills{display:flex;gap:6px;flex-wrap:wrap}.pill{display:inline-flex;gap:5px;align-items:center;padding:3px 10px;border-radius:14px;background:#ECE8DC;color:var(--ink2);font-size:13px}.pill.ok{background:var(--greenbg);color:var(--green)}
+.legend6{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:8px 0 14px}
+.tile{position:relative;background:var(--card);border:1px solid var(--line);border-top:5px solid currentColor;border-radius:var(--rad);padding:12px 14px;display:flex;flex-direction:column;gap:8px}.tile>*{color:var(--ink)}.tile.d1{color:var(--d1)}.tile.d2{color:var(--d2)}.tile.d3{color:var(--d3)}.tile.d4{color:var(--d4)}
+.tile.sel{box-shadow:0 0 0 3px var(--turmbg);border-color:var(--turm);border-top-color:currentColor}.tile.empty{background:#F8F5EA;border-style:dashed;border-top-style:solid}.tilehit{position:absolute;inset:0;background:none;border:0;border-radius:var(--rad);z-index:1}.tile details,.tile .tip{position:relative;z-index:2}
+.tt{display:flex;gap:10px;align-items:center}.tt b{display:block;font-size:15px}.ti{width:40px;height:40px;border-radius:50%;background:currentColor;display:grid;place-items:center;flex:none}.ti svg{color:#fff}
+.dots{display:inline-flex;gap:5px}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid #B9B09A}.dots i.on{background:var(--pine);border-color:var(--pine)}.tocc{display:flex;gap:8px;align-items:center}
+.lmini{display:flex;gap:3px;align-items:center}.lmini i{width:18px;height:6px;border-radius:3px;background:var(--line)}.lmini i.on{background:currentColor}.lmini span{margin-left:6px}
+.tdet summary{cursor:pointer;font-size:12.5px;color:var(--mut)}.tdet p{font-size:13px}
+.trow{display:flex;gap:18px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line2);flex-wrap:wrap}.tcr{width:210px}.tcr b{display:block}.tcr span{font-size:13px;color:var(--mut)}
+.tnodes{display:flex;align-items:flex-start;gap:0;flex-wrap:wrap}.tnode{display:flex;flex-direction:column;align-items:center;width:84px;text-align:center}.tnode span{font-size:12px;font-weight:600}.tnode em{font-style:normal;font-size:11px;color:var(--mut)}
+.nd{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid;position:relative;background:#fff;padding:0}.nd.met{background:var(--green);border-color:var(--green);color:#fff}.nd.part{background:#F1D98A;border-color:#C8901A;color:#6B4C00}.nd.not{background:var(--redbg);border-color:var(--red);color:var(--red)}.nd.ins{background:#ECE8DC;border-color:#A89F86;color:#4B554F}.nd.wait{border-style:dashed;border-color:#A89F86;color:var(--mut)}.nd.goal{border-style:dashed;border-color:var(--turm);color:#7A5500}.nd.goal.got{background:var(--turm);border-style:solid;color:#1B2A24}
+.as{position:absolute;right:-5px;bottom:-5px;width:16px;height:16px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}
+.tl{display:block;width:26px;height:2px;background:#B9B09A;margin-top:16px;flex:none}.tl.dash{background:none;border-top:2px dashed #B9B09A;height:0}
+.tleg{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:12.5px}.tleg .nd{display:inline-block;width:12px;height:12px;border-width:1px;vertical-align:-1px;margin-right:4px}
+.foot{margin-top:16px}
+/* review */
+.qstrip{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;align-items:center}.qc2{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px;text-align:left;flex:none}.qc2.on{border-color:var(--turm);box-shadow:0 0 0 3px var(--turmbg)}.qc2 b{display:block;font-size:13.5px}.qc2 em{font-style:normal;font-size:11.5px;color:var(--mut)}
+.rhead{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.rhead h2{font-size:21px}
+.rv3{display:grid;grid-template-columns:1.05fr 1.15fr 300px;gap:14px;align-items:start}@media(max-width:1250px){.rv3{grid-template-columns:1fr 1fr}.rv3 .rail{grid-column:1/-1}}@media(max-width:800px){.rv3{grid-template-columns:1fr}}
+.col{margin:0}.rail{position:sticky;top:8px}.ln.sm{width:22px;height:22px;font-size:12px;display:inline-grid;margin-right:6px;vertical-align:middle}
+.ccard{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 10px;background:#fff}.cch{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.cexp{margin:6px 0;font-size:13.5px;color:var(--ink2)}.lvls summary{cursor:pointer;font-size:12.5px;color:var(--mut)}.lvls .desc{grid-template-columns:1fr}
+.aisug{display:flex;gap:6px;align-items:center;font-size:12.5px;color:var(--mut);margin:6px 0}
+.jpick{display:grid;grid-template-columns:1fr 1fr;gap:6px}.jp{display:flex;gap:6px;align-items:center;justify-content:center;border:2px solid var(--line);background:#fff;border-radius:9px;padding:8px 6px;font-weight:600;font-size:13px}.jp:disabled{opacity:.4;cursor:not-allowed}
+.jp-met.on{background:var(--green);border-color:var(--green);color:#fff}.jp-partial.on{background:#F1D98A;border-color:#C8901A;color:#4A3400}.jp-not_met.on{background:var(--red);border-color:var(--red);color:#fff}.jp-insufficient.on{background:#6B746E;border-color:#6B746E;color:#fff}
+.ready{list-style:none;padding:0;margin:0 0 10px}.ready li{display:flex;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line2)}.ready li span{flex:1}.ready li em{font-style:normal;color:var(--mut);font-size:12.5px}.ready .ok svg{color:var(--green)}.ready .no svg{color:var(--amber)}
+.dbtns{display:flex;flex-direction:column;gap:8px}.dbtns .btn{justify-content:center}.btn.big{padding:12px;font-size:16px}
+.det{margin-top:10px}.det summary{cursor:pointer;font-size:13px;color:var(--mut)}
+.rcards{grid-template-columns:repeat(auto-fill,minmax(400px,1fr))}.rcard{flex-wrap:wrap}.rcard>div{flex:1 1 140px}.rcard .wf{white-space:nowrap}.rcard>div span{display:block}
+/* v4 */
+.hero{display:flex;gap:18px;align-items:center;background:var(--pine);color:#fff;border-radius:var(--rad);padding:20px 24px;margin:6px 0 14px;flex-wrap:wrap}.hero .hi{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}.hero .hx{flex:1 1 260px}.hero em{font:600 11.5px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--turm);font-style:normal}.hero h2{color:#fff;font-size:26px;margin:4px 0}.hero p{margin:0;color:#D6E4DB}.hero .btn.pri{background:var(--turm);color:#1B2A24;border-color:var(--turm)}
+.bigcs.c3{grid-template-columns:repeat(3,1fr)}@media(max-width:800px){.bigcs.c3{grid-template-columns:1fr}}
+.strip5{display:flex;align-items:center;gap:6px;justify-content:center;margin:18px 0}.strip5 button{display:flex;gap:7px;align-items:center;background:none;border:0;font-weight:600;font-size:13px;color:var(--ink2)}.strip5 .jn{width:30px;height:30px}.strip5 i{width:22px;height:2px;background:var(--line)}
+.stepper{display:flex;align-items:center;margin:0 0 12px;background:#fff;border:1px solid var(--line);border-radius:var(--rad);padding:12px 16px}.sn{display:flex;gap:8px;align-items:center;background:none;border:0;font-size:14px;color:var(--mut)}.sn .sc{width:30px;height:30px;border-radius:50%;border:2px solid #B9B09A;display:grid;place-items:center;font-weight:700;background:#fff}.sn.ok .sc{background:var(--green);border-color:var(--green);color:#fff}.sn.bad .sc{background:var(--red);border-color:var(--red);color:#fff}.sn.on{color:var(--ink)}.sn.on .sc{border-color:var(--turm);box-shadow:0 0 0 3px var(--turmbg);background:var(--turm);color:#1B2A24}.sl{flex:1;height:2px;background:var(--line);margin:0 10px}
+.snav{display:flex;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid var(--line2)}.hint{display:block;color:var(--mut);font-size:12.5px;margin-bottom:3px}
+.chkprev{align-items:start}.nxt{display:flex;gap:6px;align-items:flex-start;font-size:13px;margin:6px 0 0;padding:6px 8px;background:var(--turmbg);border-radius:8px}
+.tdet p{margin:6px 0;font-size:13px}
 </style></head><body>
 <div id="app"></div><div id="overlay"></div><div id="toasts" aria-live="polite"></div><div id="tour"></div>
 <script>'use strict';
@@ -419,9 +470,9 @@ const NAV = [
   ['4 · Develop', 'profile', 'Learner profiles', 'user', ALLR],
   ['5 · Monitor', 'cohort', 'Cohort dashboard', 'chart', ALLR],
   ['5 · Monitor', 'reports', 'Reports and portfolio', 'file', ['faculty', 'admin', 'quality']],
-  ['5 · Monitor', 'audit', 'Audit trail', 'clock', ['quality', 'admin']],
-  ['Trust and demo', 'governance', 'Trust and governance', 'shield', ALLR],
-  ['Trust and demo', 'pilot', 'Pilot plan (demo)', 'flag', ALLR]
+  ['Settings and governance', 'audit', 'Audit trail', 'clock', ['quality', 'admin']],
+  ['Settings and governance', 'governance', 'Trust and governance', 'shield', ALLR],
+  ['Settings and governance', 'pilot', 'Pilot plan (demo)', 'flag', ALLR]
 ];
 const LNAV = [['learner', 'My assessments', 'book'], ['submissions', 'My submissions', 'send'], ['profile', 'My competency profile', 'user'], ['governance', 'How my evidence is used', 'shield']];
 
@@ -1924,6 +1975,195 @@ VIEWS.submissions = () => {
   return inner + pageHead(L ? 'My submissions' : '2 · Assess', L ? 'My submissions' : 'Submissions', L ? 'Everything you have submitted and where it is in the process.' : 'Learner work as it arrives. Each submission becomes evidence records that wait for assessor verification.') +
     panel('', subs.length ? `<div class="tblw"><table class="tbl"><thead><tr><th>Submission</th>${L ? '' : '<th>Learner</th>'}<th>Topic</th><th>Date</th><th>Status</th>${L ? '' : '<th></th>'}</tr></thead><tbody>${rows}</tbody></table></div>` : empty('No submissions yet', L ? 'Start a topic from My assessments.' : 'Submissions appear when learners complete a topic.')) + (L ? '</div>' : '');
 };
+
+'use strict';
+/* ================= visual redesign: home, learner profile, evidence review ================= */
+const initials = n => String(n).split(/\s+/).map(x => x[0]).slice(0, 2).join('').toUpperCase();
+const PLAIN = { D1: ['Knows the theory', 'book'], D2: ['Hands-on skill', 'hand'], D3a: ['Safe work habits', 'shield'], D3b: ['Handling feedback', 'refresh'], D4: ['Workplace behaviour', 'users'] };
+const tip = (t, tx) => `<span class="tip" tabindex="0" title="${esc(tx)}">${t}</span>`;
+const dots = (n, tot) => `<span class="dots" aria-label="${n} of ${tot}">${Array.from({ length: tot }, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</span>`;
+
+/* ---------- home ---------- */
+function nextActions(pend, re, insL) {
+  const role = S.ui.role, a = [], flags = S.mod.flags.filter(f => f.status === 'open').length, draft = TOPICS.filter(t => draftBP(t.id) && draftBP(t.id).status === 'in_review').length, unplanned = TOPICS.filter(t => !approvedBP(t.id) && !draftBP(t.id));
+  const clar = pend.filter(e => e.state === 'clarification').length;
+  if (role === 'assessor') { if (pend.length) a.push(['eye', 'Review pending evidence', pend.length, 'Review', 'review']); if (re.length) a.push(['refresh', 'Reassessments to arrange', re.length, 'Open', 'review']); if (clar) a.push(['msg', 'Waiting for a learner reply', clar, 'Open', 'review']); }
+  if (role === 'faculty') { if (flags) a.push(['flag', 'Rubric wording flagged as unclear', flags, 'Fix wording', 'blueprint']); if (draft) a.push(['edit', 'Blueprint waiting for approval', draft, 'Open', 'blueprint']); if (unplanned.length) a.push(['target', 'Topic not planned yet', unplanned.length, 'Plan it', 'select']); }
+  if (['quality', 'admin'].includes(role)) { if (flags) a.push(['flag', 'Check assessment quality', flags, 'Open', 'moderation']); if (insL.length) a.push(['alert', 'Learners with too little evidence', insL.length, 'See cohort', 'cohort']); a.push(['file', 'Cohort report', '', 'Open', 'reports']); }
+  return a;
+}
+VIEWS.home = () => {
+  const pend = pendingRecs(), re = openReassess(), insL = insufficientLearners(), ver = S.evidence.filter(e => e.state === 'verified').length;
+  const prog = Object.values(S.drafts || {}).reduce((n, o) => n + Object.keys(o || {}).length, 0) + S.submissions.filter(s => s.state !== 'feedback_released').length;
+  const card = (n, l, ic2, r, cls) => `<button class="bigc ${cls}" data-act="nav" data-r="${r}"><span class="bi">${ic(ic2, 20)}</span><b>${n}</b><span>${l}</span></button>`;
+  const acts = nextActions(pend, re, insL);
+  const stages = [['1', 'Plan', 'book', 'select', `${TOPICS.filter(t => approvedBP(t.id)).length} of ${TOPICS.length} topics ready`], ['2', 'Assess', 'send', 'submissions', `${S.submissions.length} submissions`], ['3', 'Verify', 'eye', 'review', `${pend.length} waiting`], ['4', 'Develop', 'user', 'profile', `${LEARNERS.length} profiles`], ['5', 'Monitor', 'chart', 'cohort', `${ver} verified`]];
+  const cov = outcomeCoverage();
+  return pageHead('Workshop overview', 'Welder Batch 2026', '', `${tag('sim', 'Sample data')} ${S.ui.role === 'faculty' ? btn('New assessment', 'bpCreateAny', { cls: 'pri', ic: 'plus' }) : ''}`) +
+    `<div class="bigcs">${card(LEARNERS.length, 'Learners', 'users', 'profile', 'c-blue')}${card(prog, 'In progress', 'clock', 'submissions', 'c-amber')}${card(pend.length, 'Need your review', 'eye', 'review', 'c-red')}${card(ver, 'Verified records', 'check', 'cohort', 'c-green')}</div>
+  <div class="g2 hm">
+    <section class="panel"><div class="ph"><h3>Your next actions</h3></div><div class="pb">${acts.length ? acts.map(x => `<div class="act"><span class="ai">${ic(x[0], 18)}</span><div class="at">${x[1]}</div>${x[2] !== '' ? `<span class="cn">${x[2]}</span>` : ''}${btn(x[3], 'nav', { cls: 'sm', d: { r: x[4] } })}</div>`).join('') : `<div class="empty">${ic('check', 22)}<b>All caught up</b></div>`}</div></section>
+    <section class="panel"><div class="ph"><h3>How it works</h3>${btn('Walkthrough', 'tourgo', { cls: 'sm', d: { k: '0.0' }, ic: 'play' })}</div><div class="pb"><ol class="journey">${stages.map(s => `<li><button data-act="nav" data-r="${s[3]}"><span class="jn">${ic(s[2], 18)}</span><b>${s[1]}</b><em>${s[4]}</em></button></li>`).join('')}</ol></div></section>
+  </div>
+  <section class="panel"><div class="ph"><h3>Waiting for review</h3>${pend.length ? btn('Open all', 'nav', { cls: 'sm', d: { r: 'review' } }) : ''}</div><div class="pb">${pend.length ? `<div class="rcards">${pend.map(e => `<div class="rcard"><span class="av">${initials(lname(e.lid))}</span><div><b>${lname(e.lid)}</b><span>${esc((taskOf(e) || {}).title || e.taskId)}</span></div>${wf(e.state)}${btn('Review', 'revOpen', { cls: 'sm pri', d: { id: e.id } })}</div>`).join('')}</div>` : empty('Nothing waiting')}</div></section>
+  <section class="panel"><div class="ph"><h3>Topics</h3></div><div class="pb"><div class="cards3">${TOPICS.map(bpCard).join('')}</div></div></section>
+  <details class="more"><summary>More detail: evidence coverage, gaps and activity</summary>
+   <div class="g2"><div><h5 class="sh">Evidence by outcome</h5>${cov.map(c => `<div class="cvr" title="${esc(c.o.text)}"><b>${c.o.id}</b>${c.planned ? `<div class="cvb"><i class="v" style="flex:${c.ver}"></i><i class="p" style="flex:${c.pend}"></i><i class="n" style="flex:${c.none}"></i></div>` : '<span class="muted sm">Not planned yet</span>'}</div>`).join('')}<p class="muted sm">Green verified, amber waiting, grey not yet evidenced.</p></div>
+   <div><h5 class="sh">Recent activity</h5><ul class="feed">${S.audit.slice(-6).reverse().map(a => `<li><span class="ft">${a.t}</span><span class="fb">${esc(a.text)}</span></li>`).join('')}</ul></div></div></details>`;
+};
+
+/* ---------- learner profile: competency map ---------- */
+function strandTile(lid, s, sel) {
+  const st = strandStatus(lid, s, { releasedOnly: isL() }), D = DOM[s], P = PLAIN[s], np = nextPractice(lid, s, st)[0], has = st.status !== 'not_yet';
+  const chain = Math.min(st.chain || 0, CONSISTENT_N);
+  return `<article class="tile ${D.css}${has ? '' : ' empty'}${sel ? ' sel' : ''}"><button class="tilehit" data-act="pStrand" data-s="${s}" aria-label="Show occasions for ${P[0]}"></button>
+  <div class="tt"><span class="ti">${ic(P[1], 22)}</span><div><b>${P[0]}</b><span class="muted sm">${tip(SHORT[s], D.fw)}</span></div></div>
+  <div class="ts">${chip(st.status)}</div>
+  ${has ? `<div class="tocc">${dots(st.status === 'consistent' ? CONSISTENT_N : chain, CONSISTENT_N)}<span class="muted sm">${st.status === 'consistent' ? 'Consistent' : `${chain} of ${CONSISTENT_N} independent`}</span></div>` : '<div class="muted sm">No evidence yet. This is not a low result.</div>'}
+  ${D.levels && st.level ? `<div class="lmini">${D.levels.map(l => `<i class="${D.levels.indexOf(l) <= D.levels.indexOf(st.level) ? 'on' : ''}" title="${l}"></i>`).join('')}<span class="muted sm">${st.level}</span></div>` : ''}
+  <div class="tdet"><p>${esc(st.interp)}</p>${has ? `<div class="evs">${st.evIds.slice(0, 4).map(evl).join('')}</div>` : ''}${np ? `<p class="nxt">${ic('target', 13)}<span><b>Next:</b> ${esc(np.t)}</span></p>` : ''}</div></article>`;
+}
+const NODEC = { met: 'met', partial: 'part', not_met: 'not', insufficient: 'ins' };
+function strandTimeline(lid, s) {
+  const st = strandStatus(lid, s, { releasedOnly: isL() }), P = PLAIN[s];
+  const pend = recsOf(lid).filter(e => e.state !== 'verified' && (!isL() || true) && Object.keys(e.judg).some(c => critMeta(c).domain === s));
+  const rows = st.crit.map(x => `<div class="trow"><div class="tcr"><b>${x.c}</b><span>${esc(x.m.title)}</span></div><div class="tnodes">${x.arr.map((u, i) => `<div class="tnode"><button class="nd ${NODEC[u.j]}" data-act="evopen" data-id="${u.e.id}" title="${JL[u.j]}${u.assist !== 'none' ? ', with ' + u.assist : ''}">${u.j === 'met' ? ic('check', 14) : u.j === 'partial' ? ic('half', 14) : ic('x', 14)}${u.assist !== 'none' ? `<i class="as">${ic('hand', 9)}</i>` : ''}</button><span>${JL[u.j]}</span><em>${fdate(u.date)}</em></div>`).join('<i class="tl"></i>')}${pend.filter(e => Object.keys(e.judg).includes(x.c)).map(e => `<i class="tl dash"></i><div class="tnode"><button class="nd wait" data-act="evopen" data-id="${e.id}" title="Waiting for verification">${ic('clock', 14)}</button><span>Waiting</span><em>${fdate(e.date)}</em></div>`).join('')}<i class="tl dash"></i><div class="tnode goal"><span class="nd goal${x.chain >= CONSISTENT_N ? ' got' : ''}">${ic(x.chain >= CONSISTENT_N ? 'check' : 'lock', 14)}</span><span>Consistent</span><em>${Math.min(x.chain, CONSISTENT_N)} of ${CONSISTENT_N} independent</em></div></div></div>`).join('');
+  return `<section class="panel"><div class="ph"><h3>${P[0]}: occasions over time</h3>${chip(st.status)}</div><div class="pb">${rows || `<div class="empty">${ic('dash', 20)}<b>No verified evidence yet</b><span class="muted">Evidence appears here after an assessor verifies it.</span></div>`}<div class="tleg"><span><i class="nd met"></i>Met</span><span><i class="nd part"></i>Partly met</span><span><i class="nd not"></i>Not met</span><span><i class="nd wait"></i>Waiting</span><span class="muted">Hand badge: help was given. Consistent needs ${CONSISTENT_N} independent, comparable occasions in a row.</span></div></div></section>`;
+}
+VIEWS.profile = () => {
+  const lid = profLid(), L = LEARNERS.find(x => x.id === lid), tab = S.ui.ptab2 || 'strands', recs = recsOf(lid), pend = recs.filter(e => e.state !== 'verified').length;
+  const sts = STRANDS.map(s => [s, strandStatus(lid, s, { releasedOnly: isL() })]), done = sts.filter(x => ['guided', 'independent', 'consistent'].includes(x[1].status)), todo = sts.filter(x => !['guided', 'independent', 'consistent'].includes(x[1].status));
+  const sel = S.ui.pstrand || (sts.find(x => x[1].status !== 'not_yet') || sts[0])[0];
+  const picker = isL() ? '' : `<label class="fl inl"><span>Learner</span><select data-chg="pSel" aria-label="Choose learner">${LEARNERS.map(x => `<option value="${x.id}"${x.id === lid ? ' selected' : ''}>${x.name}</option>`).join('')}</select></label>`;
+  const head = `<div class="phead"><span class="av big">${initials(L.name)}</span><div><h1>${isL() ? 'My competency profile' : L.name}</h1><div class="muted">${isL() ? L.name + ' · ' : ''}${L.roll} · Welder (SMAW)${pend ? ` · ${pend} waiting for verification` : ''}</div></div><div class="grow"></div>${picker}</div>`;
+  const summ = `<div class="two"><div class="card ok"><div class="ct">${isL() ? 'I have shown' : 'Shown so far'}</div><div class="pills">${done.length ? done.map(x => `<span class="pill ok">${ic(PLAIN[x[0]][1], 13)}${PLAIN[x[0]][0]}</span>`).join('') : '<span class="muted">Nothing verified yet</span>'}</div></div><div class="card"><div class="ct">${isL() ? 'I still need to show' : 'Still to show'}</div><div class="pills">${todo.map(x => `<span class="pill">${ic(PLAIN[x[0]][1], 13)}${PLAIN[x[0]][0]}</span>`).join('') || '<span class="muted">Everything has been shown</span>'}</div></div></div>`;
+  const tabs = `<div class="tabs2"><button class="${tab === 'strands' ? 'on' : ''}" data-act="pTab" data-k="strands">Competency map</button><button class="${tab === 'tl' ? 'on' : ''}" data-act="pTab" data-k="tl">Activity</button></div>`;
+  let body;
+  if (tab === 'strands') body = summ + `<div class="legend6">${Object.keys(EVS).map(k => `<span title="${esc(EVS[k].d)}">${chip(k)}</span>`).join('')}</div><div class="tiles">${STRANDS.map(s => strandTile(lid, s, s === sel)).join('')}</div>` + strandTimeline(lid, sel);
+  else { const ev = tlEvents(lid); body = ev.length ? `<ol class="tline">${ev.map(x => `<li class="tl-${x.kind}"><span class="td">${ic({ verified: 'check', submitted: 'clock', reassess: 'alert', feedback: 'send' }[x.kind], 14)}</span><div><div class="muted sm">${fdate(x.at)}</div><b>${esc(x.title)}</b>${x.body ? `<p>${esc(x.body)}</p>` : ''}<div class="row gap wrap">${x.strands.map(s => dchip(s)).join('')}${x.ev ? evl(x.ev) : ''}</div></div></li>`).join('')}</ol>` : empty('No events yet'); }
+  const out = `<div class="phw">${head}${tabs}${body}<p class="muted sm foot">${isL() ? 'This is a record of evidence, not an official certificate.' : 'For teaching guidance only. Not an official certification outcome.'}</p></div>`;
+  return isL() ? `<div class="lwrap">${out}</div>` : out;
+};
+ACT.pStrand = el => { S.ui.pstrand = el.dataset.s; save(); render(); };
+
+/* ---------- evidence review ---------- */
+function critCard(rec, c, j, ro) {
+  const m = critMeta(c), r = (bpById(rec.bpId).rubric.find(x => x.id === c) || {}), ok = allowedJ(rec, c), needWhy = j.final && j.final !== j.proposed;
+  const opts = [['met', 'check', 'Met'], ['partial', 'half', 'Partly met'], ['not_met', 'x', 'Not met'], ['insufficient', 'alert', 'Not enough']];
+  return `<div class="ccard"><div class="cch">${dchip(m.domain)}<b>${esc(m.title)}</b><span class="muted sm">${c}</span></div>
+  <p class="cexp">${esc((r.d && r.d.met) || '')}</p>
+  <details class="lvls"><summary>Show all levels</summary><div class="desc"><div><b>Met</b>${esc(r.d ? r.d.met : '')}</div><div><b>Partly met</b>${esc(r.d ? r.d.partial : '')}</div><div><b>Not met</b>${esc(r.d ? r.d.not_met : '')}</div></div></details>
+  <div class="aisug">${ic('info', 13)} AI suggests ${jchip(j.proposed)} ${SIMB()}</div>
+  <div class="jpick" role="group" aria-label="Your judgement for ${esc(m.title)}">${opts.map(o => { const on = j.final === o[0], allowed = ok.includes(o[0]); return `<button class="jp jp-${o[0]}${on ? ' on' : ''}" ${ro || !allowed ? 'disabled' : ''} data-act="jSet" data-c="${c}" data-v="${o[0]}" title="${allowed ? '' : 'This evidence type cannot support this judgement'}">${ic(o[1], 14)}${o[2]}</button>`; }).join('')}</div>
+  ${ok.length < 4 ? `<p class="muted sm">${ic('info', 12)} Greyed options cannot be supported by this kind of evidence.</p>` : ''}
+  ${(needWhy || j.rationale) ? `<label class="fl"><span>Why did you change the AI suggestion?${needWhy ? ' *' : ''}</span><textarea rows="2" data-chg="jWhy" data-c="${c}" ${ro ? 'disabled' : ''}>${esc(j.rationale)}</textarea></label>` : ''}</div>`;
+}
+ACT.jSet = el => { const j = cr().judg[el.dataset.c]; j.final = el.dataset.v; save(); render(); };
+VIEWS.review = () => {
+  const q = revQueue(); if (!S.ui.rev || !recById(S.ui.rev)) S.ui.rev = (q[0] || S.evidence[0] || {}).id;
+  const rec = recById(S.ui.rev);
+  if (!rec) return pageHead('3 · Verify', 'Evidence review', '') + empty('No evidence records');
+  const t = taskOf(rec), canAct = ['assessor', 'faculty'].includes(S.ui.role), ro = rec.state === 'verified' || !canAct, sub = S.submissions.find(s => s.id === rec.sub);
+  if (!ro) openedRecord(rec);
+  const iss = ro ? [] : verifyIssues(rec), nObs = rec.obs.length, nOk = rec.obs.filter(o => o.state !== 'proposed' && !(o.state === 'rejected' && !o.corr && !o.noCorr)).length;
+  const strip = `<div class="qstrip">${q.map(e => `<button class="qc2${e.id === rec.id ? ' on' : ''}" data-act="revOpen" data-id="${e.id}"><span class="av sm">${initials(lname(e.lid))}</span><span><b>${lname(e.lid).split(' ')[0]}</b><em>${esc(((taskOf(e) || {}).title || e.taskId).slice(0, 22))}</em></span>${wf(e.state)}</button>`).join('')}<label class="chk sm"><input type="checkbox" ${S.ui.rshowV ? 'checked' : ''} data-chg="rShowV"> Show verified</label></div>`;
+  const steps = t ? stepsOf(t) : [];
+  const evid = rec.raw.kind === 'recording' ? `<button class="vthumb" data-act="vidOpen" aria-label="Play sample recording (preview unavailable in this demo)"><span class="vplay">${ic('play', 30)}</span><span class="vbar"><b>Sample recording · ${rec.raw.dur}</b><em>Evidence ID: ${rec.id}</em></span><span class="vtag">Demo placeholder</span></button>
+    <h5 class="sh">Learner says they did</h5><div class="pills">${steps.map(s => `<span class="pill ${rec.raw.checklist && rec.raw.checklist[s.n] ? 'ok' : ''}">${rec.raw.checklist && rec.raw.checklist[s.n] ? ic('check', 12) : ic('x', 12)} ${s.n}</span>`).join('')}</div>${rec.raw.note ? `<p class="muted sm">Note: ${esc(rec.raw.note)}</p>` : ''}` : `<div class="card"><b>Recorded answer</b><p>${esc(rec.raw.summary || '')}</p></div>`;
+  const who = `<div class="rhead"><span class="av big">${initials(lname(rec.lid))}</span><div><div class="eyebrow">${rec.id} · ${fdate(rec.date)}</div><h2>${esc(t ? t.title : rec.taskId)}</h2><div class="muted">${lname(rec.lid)}</div></div><div class="grow"></div>${wf(rec.state)}</div>`;
+  const clar = rec.state === 'clarification' && rec.clarify ? `<div class="note warn">${ic('alert', 15)}<span><b>Waiting for ${lname(rec.lid)}:</b> ${esc(rec.clarify.text)}</span></div>` : '';
+  const re = rec.reassess ? `<div class="note warn">${ic('alert', 15)}<span><b>Reassessment requested:</b> ${esc(rec.reassess.reason)}</span></div>` : '';
+  const ready = [['Observations checked', nOk === nObs, `${nOk} of ${nObs}`], ['Assistance confirmed', rec.raw.kind !== 'recording' || rec.cond.assistConfirmed !== false, ''], ['Judgements chosen', Object.values(rec.judg).every(j => j.final), `${Object.values(rec.judg).filter(j => j.final).length} of ${Object.keys(rec.judg).length}`]];
+  const decide = ro ? (rec.state === 'verified' ? `<div class="note ok">${ic('check', 15)}<span>Verified by ${uname(rec.verifiedBy)} on ${fdate(rec.verifiedAt)}. Read-only.</span></div>${canAct && !rec.reassess ? btn('Reassess', 'rReassess', { cls: 'sm' }) : ''}` : `<div class="note info">${ic('info', 15)}<span>Your role can view this record but not act on it.</span></div>`)
+    : `<ul class="ready">${ready.map(r => `<li class="${r[1] ? 'ok' : 'no'}">${ic(r[1] ? 'check' : 'alert', 14)}<span>${r[0]}</span><em>${r[2]}</em></li>`).join('')}</ul>${iss.length ? `<p class="muted sm">${ic('info', 12)} ${iss.length} thing${iss.length === 1 ? '' : 's'} left before you can verify.</p>` : ''}
+    <div class="dbtns">${btn('Verify', 'rVerify', { cls: 'pri big', ic: 'check' })}${btn('Needs clarification', 'rClar', { ic: 'msg' })}${btn('Reassess', 'rReassess', { ic: 'refresh' })}</div>`;
+  let fbp = '';
+  if (sub && sub.evidence.every(id => recById(id).state === 'verified') && canAct) fbp = sub.state === 'feedback_released' ? panel('Feedback', `<div class="note ok">${ic('check', 15)}<span>Feedback released to ${lname(sub.lid)} on ${fdate(sub.feedback ? sub.feedback.at : sub.date)}.</span></div><pre class="fbt">${esc(sub.feedback ? sub.feedback.text : feedbackDraft(sub))}</pre>`) : panel('Send feedback to the learner', `<p class="muted">Everything for ${sub.id} is verified. Edit, then release. The learner sees nothing until then.</p><textarea id="fbtext" rows="7" class="mono">${esc(feedbackDraft(sub))}</textarea><div class="row">${btn('Release feedback', 'relFb', { cls: 'pri', ic: 'send', d: { id: sub.id } })}</div>`);
+  return pageHead('3 · Verify', 'Evidence review', '') + strip + `<section class="panel"><div class="pb">${who}${clar}${re}</div></section>
+  <div class="rv3"><section class="panel col"><div class="ph"><h3><span class="ln sm">1</span> Evidence</h3></div><div class="pb">${evid}${condBlock(rec, ro)}<div class="det"><h5 class="sh">Where did this come from?</h5><div class="kvl"><div><b>Capture</b>${esc(rec.cond.capture || '-')}</div><div><b>Environment</b>${esc(rec.cond.env || '-')}</div><div><b>Evidence source</b>${esc(rec.provenance)}</div></div></div></div></section>
+  <section class="panel col"><div class="ph"><h3><span class="ln sm">2</span> What should be demonstrated</h3></div><div class="pb">${Object.entries(rec.judg).map(([c, j]) => critCard(rec, c, j, ro)).join('')}${ro ? '' : btn('Update AI suggestion', 'rResug', { cls: 'xs', ic: 'refresh' })}</div></section>
+  <section class="panel col rail"><div class="ph"><h3><span class="ln sm">3</span> Your decision</h3></div><div class="pb">${decide}</div></section></div>
+  <section class="panel"><div class="ph"><h3><span class="ln sm">i</span> What the AI saw</h3><span class="muted sm">${nOk} of ${nObs} checked · AI proposes, you decide</span></div><div class="pb">${obsLayer(rec, ro)}</div></section>
+  <div class="g2"><section class="panel"><div class="ph"><h3><span class="ln sm">4</span> What this changes on the profile</h3></div><div class="pb">${interpLayer(rec)}</div></section><section class="panel"><div class="ph"><h3><span class="ln sm">5</span> How good is the evidence?</h3></div><div class="pb">${qualLayer(rec, ro)}</div></section></div>${fbp}`;
+};
+
+/* ================= round 4: role-specific home, guided builder, nothing hidden ================= */
+VIEWS.home = () => {
+  const role = S.ui.role, pend = pendingRecs(), re = openReassess(), insL = insufficientLearners(), ver = S.evidence.filter(e => e.state === 'verified').length;
+  const flags = S.mod.flags.filter(f => f.status === 'open').length, clar = pend.filter(e => e.state === 'clarification').length;
+  const inRev = TOPICS.filter(t => draftBP(t.id) && draftBP(t.id).status === 'in_review'), unplanned = TOPICS.filter(t => !approvedBP(t.id) && !draftBP(t.id));
+  const card = (n, l, ic2, r, cls) => `<button class="bigc ${cls}" data-act="nav" data-r="${r}"><span class="bi">${ic(ic2, 20)}</span><b>${n}</b><span>${l}</span></button>`;
+  let cards, hero;
+  const H = (icn, title, sub, label, act, d) => ({ icn, title, sub, label, act, d });
+  if (role === 'assessor') {
+    cards = [card(pend.length, 'Need your review', 'eye', 'review', 'c-red'), card(re.length, 'Reassessments open', 'refresh', 'review', 'c-amber'), card(clar, 'Waiting for a learner reply', 'msg', 'review', 'c-blue')];
+    hero = pend.length ? H('eye', `Review ${lname(pend[0].lid)}'s evidence`, esc((taskOf(pend[0]) || {}).title || ''), 'Start review', 'revOpen', { id: pend[0].id }) : H('check', 'You are all caught up', 'No evidence is waiting for review.', 'See learner profiles', 'nav', { r: 'profile' });
+  } else if (role === 'faculty') {
+    const nTasks = TOPICS.reduce((n, t) => n + ((workBP(t.id) || { tasks: [] }).tasks.length), 0);
+    cards = [card(`${TOPICS.filter(t => approvedBP(t.id)).length} of ${TOPICS.length}`, 'Topics ready for learners', 'book', 'select', 'c-green'), card(nTasks, 'Tasks written', 'edit', 'builder', 'c-blue'), card(flags + inRev.length, 'Need a decision from you', 'flag', 'blueprint', 'c-amber')];
+    hero = inRev.length ? H('edit', `Approve the blueprint for Topic ${inRev[0].n}`, inRev[0].name, 'Open blueprint', 'nav', { r: 'blueprint' }) : unplanned.length ? H('target', `Plan Topic ${unplanned[0].n}: ${unplanned[0].name}`, 'No blueprint yet. Choose the curriculum outcomes first.', 'Start planning', 'nav', { r: 'select' }) : flags ? H('flag', 'Fix rubric wording that learners found unclear', `${flags} open flag${flags > 1 ? 's' : ''}`, 'Open blueprint', 'nav', { r: 'blueprint' }) : H('plus', 'Create or improve an assessment', 'All topics have an approved blueprint.', 'Open builder', 'nav', { r: 'builder' });
+  } else if (role === 'quality') {
+    cards = [card(flags, 'Open rubric flags', 'flag', 'moderation', 'c-red'), card(insL.length, 'Learners with too little evidence', 'alert', 'cohort', 'c-amber'), card(ver, 'Verified records', 'check', 'cohort', 'c-green')];
+    hero = flags ? H('flag', 'Check assessment consistency', `${flags} rubric flag${flags > 1 ? 's' : ''} to look at`, 'Open review', 'nav', { r: 'moderation' }) : H('chart', 'See how the cohort is doing', `${insL.length} learner${insL.length === 1 ? '' : 's'} with too little evidence`, 'Open cohort', 'nav', { r: 'cohort' });
+  } else {
+    cards = [card(LEARNERS.length, 'Learners', 'users', 'profile', 'c-blue'), card(ver, 'Verified records', 'check', 'cohort', 'c-green'), card(insL.length, 'Learners with too little evidence', 'alert', 'cohort', 'c-amber')];
+    hero = H('chart', 'See how the cohort is doing', `${pend.length} record${pend.length === 1 ? '' : 's'} still waiting for verification`, 'Open cohort', 'nav', { r: 'cohort' });
+  }
+  const rest = nextActions(pend, re, insL).filter(x => x[1] !== 'Cohort report' || role !== 'admin');
+  const stages = [['Plan', 'book', 'select'], ['Assess', 'send', 'submissions'], ['Verify', 'eye', 'review'], ['Develop', 'user', 'profile'], ['Monitor', 'chart', 'cohort']];
+  const showQ = role === 'assessor';
+  return pageHead(ROLES_LABEL(role), 'Welder Batch 2026', '', `${tag('sim', 'Sample data')} ${btn('Walkthrough', 'tourgo', { cls: 'sm', d: { k: '0.0' }, ic: 'play' })}`) +
+    `<section class="hero"><span class="hi">${ic(hero.icn, 30)}</span><div class="hx"><em>Do this next</em><h2>${hero.title}</h2><p>${hero.sub}</p></div>${btn(hero.label, hero.act, { cls: 'pri big', d: hero.d })}</section>
+    <div class="bigcs c3">${cards.join('')}</div>
+    ${rest.length ? `<section class="panel"><div class="ph"><h3>Also on your list</h3></div><div class="pb">${rest.map(x => `<div class="act"><span class="ai">${ic(x[0], 18)}</span><div class="at">${x[1]}</div>${x[2] !== '' ? `<span class="cn">${x[2]}</span>` : ''}${btn(x[3], 'nav', { cls: 'sm', d: { r: x[4] } })}</div>`).join('')}</div></section>` : ''}
+    ${showQ && pend.length ? `<section class="panel"><div class="ph"><h3>Waiting for review</h3></div><div class="pb"><div class="rcards">${pend.map(e => `<div class="rcard"><span class="av">${initials(lname(e.lid))}</span><div><b>${lname(e.lid)}</b><span>${esc((taskOf(e) || {}).title || e.taskId)}</span></div>${wf(e.state)}${btn('Review', 'revOpen', { cls: 'sm pri', d: { id: e.id } })}</div>`).join('')}</div></div></section>` : ''}
+    ${role === 'faculty' ? `<section class="panel"><div class="ph"><h3>Topics</h3></div><div class="pb"><div class="cards3">${TOPICS.map(bpCard).join('')}</div></div></section>` : ''}
+    <div class="strip5">${stages.map((s, i) => `<button data-act="nav" data-r="${s[2]}"><span class="jn">${ic(s[1], 16)}</span>${s[0]}</button>`).join('<i></i>')}</div>`;
+};
+const ROLES_LABEL = r => ({ faculty: 'Faculty', assessor: 'Assessor', quality: 'Quality lead', admin: 'Programme admin' }[r] || 'Overview');
+
+/* ---- guided builder ---- */
+const BSTEPS = [['Outcome', 'target', 'What should learners show?'], ['Task', 'edit', 'Write the task'], ['Rules', 'shield', 'Set the rules'], ['Check', 'check', 'Check and preview']];
+function bstepStatus(c) {
+  const t = c.t, b = c.b, ms = c.scratch ? [1] : b.mappings.filter(m => m.task === t.id), q = qcTask(t, b), fails = q.filter(x => x.level === 'fail').length;
+  return [ms.length ? 'ok' : 'todo', (t.title && t.stem) ? 'ok' : 'todo', (t.acceptance && t.acceptance.length) ? 'ok' : 'todo', fails ? 'bad' : 'ok'];
+}
+function bfield(c, can) {
+  const dis = can ? '' : ' disabled', P = p => `data-chg="tf" data-p="${p}"`;
+  return (p, l, v, rows, extra, hint) => `<label class="fl"><span>${l}</span>${hint ? `<small class="hint">${hint}</small>` : ''}${rows ? `<textarea rows="${rows}" ${P(p)} ${extra || ''}${dis}>${esc(v)}</textarea>` : `<input value="${esc(v)}" ${P(p)}${dis}>`}</label>`;
+}
+function bstepBody(step, c, can) {
+  const t = c.t, b = c.b, dis = can ? '' : ' disabled', P = p => `data-chg="tf" data-p="${p}"`, f = bfield(c, can);
+  if (step === 0) {
+    const outs = allOutcomes().filter(o => o.t === (c.scratch ? 'T3' : S.ui.topic)), ms = c.scratch ? [] : b.mappings.filter(m => m.task === t.id);
+    return `<div class="form2"><label class="fl"><span>Curriculum outcome</span><select ${P('outcome')}${dis}>${outs.map(o => `<option value="${o.id}"${o.id === t.outcome ? ' selected' : ''}>${o.id}: ${esc(o.text.slice(0, 70))}</option>`).join('')}</select></label>
+    <label class="fl"><span>Main skill area</span><select ${P('domain')}${dis}>${STRANDS.map(s => `<option value="${s}"${s === t.domain ? ' selected' : ''}>${PLAIN[s][0]}</option>`).join('')}</select></label></div>
+    <h5 class="sh">Criteria this task will give evidence for</h5>${c.scratch ? '<p class="muted">Scratch example. It is not part of any blueprint.</p>' : ms.length ? ms.map(m => { const r = b.rubric.find(x => x.id === m.rubric); return `<div class="row gap wrap sub">${dchip(m.domain)}<b>${m.rubric}</b> ${esc(r ? r.title : '')}</div>`; }).join('') + btn('Change in the blueprint', 'nav', { cls: 'xs', d: { r: 'blueprint' } }) : `<div class="note warn">${ic('alert', 14)}<span><b>Not linked yet.</b> A task needs at least one criterion, or it cannot produce evidence.</span>${can ? btn('Link to a criterion', 'inclDomT', { cls: 'xs', d: { t: t.id } }) : ''}</div>`}`;
+  }
+  if (step === 1) return `${f('title', 'Task title', t.title)}${f('scenario', 'Situation the learner is in', t.scenario, 3, '', 'Name the process, joint, material and any visible problem.')}${f('stem', 'What the learner is asked to do', t.stem, 3)}<div class="form2">${f('role', 'Learner role', t.role)}<label class="fl"><span>Response format</span><input value="${TYPES[t.type]}" disabled></label></div>${typeBlock(t, can)}`;
+  if (step === 2) return `<div class="form2">${f('equipment', 'Equipment', t.equipment)}${f('materials', 'Materials', t.materials)}${f('resources', 'Allowed resources', t.resources)}${f('assistance', 'Assistance rule', t.assistance)}</div>${f('expected', 'What a good response contains', t.expected, 2)}${f('acceptance', 'Acceptance criteria (one per line)', (t.acceptance || []).join('\n'), 3, 'data-lines="1"')}${f('critical', 'Critical errors (one per line)', (t.critical || []).join('\n'), 2, 'data-lines="1"')}<div class="form2">${f('safety', 'Safety constraints', t.safety)}${f('terms', 'Technical terms to define for the learner', t.terms)}${f('language', 'Language settings', t.language)}${f('access', 'Accessibility settings', t.access)}</div>`;
+  const q = qcTask(t, b), fails = q.filter(x => x.level === 'fail'), warns = q.filter(x => x.level === 'warn');
+  return `<div class="note ${fails.length ? 'bad' : warns.length ? 'warn' : 'ok'}">${ic(fails.length ? 'x' : warns.length ? 'alert' : 'check', 15)}<span><b>${fails.length ? `${fails.length} thing${fails.length > 1 ? 's' : ''} to fix before this task can be used` : warns.length ? 'Usable, with warnings' : 'This task passes all checks'}</b></span></div><div class="g2 chkprev"><div>${qualityView(c)}</div><div><h5 class="sh">What the learner sees</h5><div class="prevwrap">${renderTask(t, { preview: true })}</div></div></div>`;
+}
+VIEWS.builder = () => {
+  const tp = S.ui.topic, c = bctx(), T = TOPICS.find(x => x.id === tp), bp = workBP(tp), can = S.ui.role === 'faculty' && (c.scratch || canEditBP(bp));
+  const topics = `<div class="tabs2">${TOPICS.map(x => `<button class="${x.id === tp ? 'on' : ''}" data-act="bldTopic" data-t="${x.id}">Topic ${x.n}</button>`).join('')}</div>`;
+  if (!bp && !c.scratch) return pageHead('Plan · Step 3', 'Assessment builder', T.name) + topics + panel('', empty('No blueprint for this topic', 'Plan the topic first.') + `<div class="row center">${btn('Plan this topic', 'nav', { cls: 'pri', d: { r: 'select' } })}</div>`);
+  const list = bp ? bp.tasks.map(x => { const q = qcTask(x, bp), f = q.some(y => y.level === 'fail'), w = q.some(y => y.level === 'warn'); return `<button class="tli${!c.scratch && c.t && c.t.id === x.id ? ' on' : ''}" data-act="tskSel" data-id="${x.id}"><span class="tq ${f ? 'f' : w ? 'w' : 'p'}">${ic(f ? 'x' : w ? 'alert' : 'check', 12)}</span><div><b>${x.id}</b><span>${esc(x.title)}</span><em>${TYPES[x.type]}</em></div></button>`; }).join('') : '';
+  const side = `<aside class="tlist"><div class="tlh">Tasks in this topic</div>${list}${c.scratch ? `<button class="tli on"><span class="tq w">${ic('edit', 12)}</span><div><b>${c.t.id}</b><span>${esc(c.t.title)}</span><em>Scratch example</em></div></button>${btn('Back to blueprint tasks', 'exitScratch', { cls: 'xs' })}` : ''}${can && !c.scratch ? btn('Add a task', 'addTask', { cls: 'sm pri', ic: 'plus' }) : ''}</aside>`;
+  const head = pageHead('Plan · Step 3', 'Assessment builder', `Topic ${T.n}: ${T.name}`, `${btn('Before and after example', 'exampleOpen', { ic: 'eye' })}`);
+  if (!c.t) return head + topics + `<div class="builder">${side}<div class="bmain">${empty('Add a task to begin')}</div></div>`;
+  const step = Math.min(S.ui.bstep || 0, 3), st = bstepStatus(c);
+  const nodes = BSTEPS.map((s, i) => `<button class="sn ${i === step ? 'on' : ''} ${st[i]}" data-act="bStep" data-k="${i}"><span class="sc">${st[i] === 'ok' && i !== step ? ic('check', 14) : st[i] === 'bad' ? ic('x', 14) : i + 1}</span><b>${s[0]}</b></button>`).join('<i class="sl"></i>');
+  const allOk = st.every(x => x === 'ok');
+  const nav = `<div class="snav">${step > 0 ? btn('Back', 'bStepGo', { d: { k: step - 1 } }) : '<span></span>'}${step < 3 ? btn('Next: ' + BSTEPS[step + 1][0], 'bStepGo', { cls: 'pri', d: { k: step + 1 } }) : (c.scratch ? '' : btn(allOk ? 'Task ready. Back to blueprint' : 'Back to blueprint', 'nav', { cls: allOk ? 'pri' : '', d: { r: 'blueprint' } }))}</div>`;
+  return head + topics + `<div class="bpbar"><div class="row gap wrap"><b>${bp ? bp.id : 'Scratch example'}</b>${bp ? wf(bp.status) : ''}${c.scratch ? ILL() : ''}<span class="muted">${bp && bp.status === 'approved' && can ? 'Editing an approved blueprint creates a new draft version.' : ''}</span></div></div>
+  <div class="builder">${side}<div class="bmain"><div class="stepper">${nodes}</div><section class="panel"><div class="ph"><h3>${c.t.id}: ${BSTEPS[step][2]}</h3>${step === 1 || step === 2 ? SMEP() : ''}</div><div class="pb">${bstepBody(step, c, can)}${nav}</div></section></div></div>`;
+};
+ACT.bStep = el => { S.ui.bstep = +el.dataset.k; save(); render(); };
+ACT.bStepGo = el => { S.ui.bstep = +el.dataset.k; save(); render(); };
+ACT.tskSel = el => { S.ui.taskId = el.dataset.id; S.ui.scratch = null; S.ui.bstep = 0; save(); render(); };
+ACT.loadEx = el => { closeOv(); S.ui.scratch = el.dataset.k === 'weak' ? clone(WEAK) : Object.assign(IMPROVED(), { id: 'IMPROVED', title: 'Improved example: defect image task' }); S.ui.scratchMaps = el.dataset.k === 'weak' ? [] : T3template().mappings.map(m => Object.assign({}, m, { task: 'IMPROVED' })); S.ui.taskId = S.ui.scratch.id; S.ui.bstep = 3; save(); go('builder'); };
 
 
 try{boot();}catch(e){document.body.insertAdjacentHTML('afterbegin','<pre style="color:red;padding:20px">'+e.stack+'</pre>');console.error(e);}
